@@ -111,17 +111,6 @@ table {
   border-collapse: collapse;
 }
 
-.table-scroll {
-    max-width: 100%;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;   /* smooth momentum scroll on iOS */
-}
-
-.table-scroll table {
-    min-width: 600px;                    /* pick roughly where it stops being readable */
-    border-collapse: collapse;
-}
-
 th {
   border-bottom: 1px solid #000000;
 }
